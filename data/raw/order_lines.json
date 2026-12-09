@@ -1,0 +1,18 @@
+[
+  {"order_id": 101, "line_number": 1, "product_id": 1, "product_name": "Laptop Bag", "category": "Accessories", "quantity": 1, "unit_price": 1500.00},
+  {"order_id": 101, "line_number": 2, "product_id": 2, "product_name": "Wireless Mouse", "category": "Electronics", "quantity": 2, "unit_price": 600.00},
+  {"order_id": 102, "line_number": 1, "product_id": 2, "product_name": "Wireless Mouse", "category": "Electronics", "quantity": 1, "unit_price": 600.00},
+  {"order_id": 103, "line_number": 1, "product_id": 3, "product_name": "Notebook", "category": "Stationery", "quantity": 5, "unit_price": 50.00},
+  {"order_id": 104, "line_number": 1, "product_id": 1, "product_name": "Laptop Bag", "category": "Accessories", "quantity": 1, "unit_price": 1500.00},
+  {"order_id": 105, "line_number": 1, "product_id": 4, "product_name": "Water Bottle", "category": "Home", "quantity": 2, "unit_price": 300.00},
+  {"order_id": 106, "line_number": 1, "product_id": 3, "product_name": "Notebook", "category": "Stationery", "quantity": 2, "unit_price": 50.00},
+  {"order_id": 112, "line_number": 1, "product_id": 1, "product_name": "Laptop Bag", "category": "Accessories", "quantity": 1, "unit_price": 1500.00},
+  {"order_id": 112, "line_number": 2, "product_id": 2, "product_name": "Wireless Mouse", "category": "Electronics", "quantity": 2, "unit_price": 600.00},
+  {"order_id": 109, "line_number": 1, "product_id": 3, "product_name": "Notebook", "category": "Stationery", "quantity": -1, "unit_price": 50.00},
+  {"order_id": 999, "line_number": 1, "product_id": 2, "product_name": "Wireless Mouse", "category": "Electronics", "quantity": 1, "unit_price": 600.00},
+  {"order_id": 107, "line_number": 1, "product_id": 4, "product_name": "Water Bottle", "category": "Home", "quantity": 1, "unit_price": 300.00},
+  {"order_id": 102, "line_number": 1, "product_id": 2, "product_name": "Wireless Mouse", "category": "Electronics", "quantity": 3, "unit_price": 600.00},
+  {"order_id": 103, "line_number": 2, "product_id": 3, "product_name": "Notebook", "category": "Stationery", "quantity": "two", "unit_price": 50.00},
+  {"order_id": 105, "line_number": 2, "product_id": 4, "product_name": "", "category": "Home", "quantity": 1, "unit_price": 300.00},
+  "corrupted_entry"
+]
