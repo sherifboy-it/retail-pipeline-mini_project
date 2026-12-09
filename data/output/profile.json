@@ -1,0 +1,125 @@
+{
+  "customers": {
+    "columns": {
+      "city": {
+        "distinct": 5,
+        "max": "Mumbai",
+        "min": "Bhopal",
+        "nulls": 1
+      },
+      "customer_id": {
+        "distinct": 6,
+        "max": 10,
+        "min": 1,
+        "nulls": 0
+      },
+      "email": {
+        "distinct": 6,
+        "max": "rohan@example.com",
+        "min": "aarav@example.com",
+        "nulls": 0
+      },
+      "first_name": {
+        "distinct": 6,
+        "max": "Rohan",
+        "min": "Aarav",
+        "nulls": 0
+      },
+      "last_name": {
+        "distinct": 6,
+        "max": "Verma",
+        "min": "Das",
+        "nulls": 0
+      },
+      "signup_date": {
+        "distinct": 6,
+        "max": "2024-06-01",
+        "min": "2024-01-15",
+        "nulls": 0
+      }
+    },
+    "row_count": 6
+  },
+  "order_lines": {
+    "columns": {
+      "category": {
+        "distinct": 4,
+        "max": "Stationery",
+        "min": "Accessories",
+        "nulls": 0
+      },
+      "line_amount": {
+        "distinct": 5,
+        "max": 1500.0,
+        "min": 100.0,
+        "nulls": 0
+      },
+      "line_number": {
+        "distinct": 2,
+        "max": 2,
+        "min": 1,
+        "nulls": 0
+      },
+      "order_id": {
+        "distinct": 7,
+        "max": 112,
+        "min": 101,
+        "nulls": 0
+      },
+      "product_id": {
+        "distinct": 4,
+        "max": 4,
+        "min": 1,
+        "nulls": 0
+      },
+      "product_name": {
+        "distinct": 4,
+        "max": "Wireless Mouse",
+        "min": "Laptop Bag",
+        "nulls": 0
+      },
+      "quantity": {
+        "distinct": 3,
+        "max": 5,
+        "min": 1,
+        "nulls": 0
+      },
+      "unit_price": {
+        "distinct": 4,
+        "max": 1500.0,
+        "min": 50.0,
+        "nulls": 0
+      }
+    },
+    "row_count": 9
+  },
+  "orders": {
+    "columns": {
+      "customer_id": {
+        "distinct": 5,
+        "max": 5,
+        "min": 1,
+        "nulls": 0
+      },
+      "order_date": {
+        "distinct": 4,
+        "max": "2024-07-04",
+        "min": "2024-07-01",
+        "nulls": 0
+      },
+      "order_id": {
+        "distinct": 8,
+        "max": 112,
+        "min": 101,
+        "nulls": 0
+      },
+      "status": {
+        "distinct": 3,
+        "max": "RETURNED",
+        "min": "CANCELLED",
+        "nulls": 0
+      }
+    },
+    "row_count": 8
+  }
+}
